@@ -115,7 +115,7 @@ end;
 //Очистка / Отключение правил
 procedure TBypassForm.ClearBtnClick(Sender: TObject);
 begin
-  if MessageDlg(SClearRules, mtConfirmation, [mbYes, mbNo], 0) = mrYes then
+  if MessageDlg(SClearRules, mtWarning, [mbYes, mbNo], 0) = mrYes then
   begin
     Memo1.Clear;
     Memo1.Lines.SaveToFile(MainForm.WorkDir + '/forwarding-rules.txt');
