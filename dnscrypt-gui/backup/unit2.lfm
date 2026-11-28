@@ -34,7 +34,7 @@ object BypassForm: TBypassForm
     WordWrap = False
     OnChange = Memo1Change
   end
-  object BitBtn1: TBitBtn
+  object DefaultBtn: TBitBtn
     Left = 8
     Height = 38
     Hint = 'Loading default rules'
@@ -44,7 +44,7 @@ object BypassForm: TBypassForm
     ParentShowHint = False
     ShowHint = True
     TabOrder = 0
-    OnClick = BitBtn1Click
+    OnClick = DefaultBtnClick
   end
   object SaveBtn: TBitBtn
     AnchorSideRight.Control = Owner
@@ -62,19 +62,31 @@ object BypassForm: TBypassForm
     TabOrder = 2
     OnClick = SaveBtnClick
   end
-  object BitBtn2: TBitBtn
+  object FindBtn: TBitBtn
     AnchorSideLeft.Control = Owner
     AnchorSideLeft.Side = asrCenter
     Left = 399
     Height = 38
-    Hint = 'Ctrl+F'
+    Hint = 'Find text (Ctrl+F)'
     Top = 8
     Width = 120
     Caption = 'Find'
     ParentShowHint = False
     ShowHint = True
     TabOrder = 1
-    OnClick = BitBtn2Click
+    OnClick = FindBtnClick
+  end
+  object ClearBtn: TBitBtn
+    Left = 134
+    Height = 38
+    Hint = 'Clear/Disable rules'
+    Top = 8
+    Width = 120
+    Caption = 'Clear'
+    ParentShowHint = False
+    ShowHint = True
+    TabOrder = 4
+    OnClick = ClearBtnClick
   end
   object FindDialog1: TFindDialog
     OnShow = FindDialog1Show

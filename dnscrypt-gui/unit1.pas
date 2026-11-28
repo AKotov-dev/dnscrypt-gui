@@ -63,7 +63,8 @@ type
 resourcestring
   SSearchComplete = 'Search complete. No further matches found.';
   SSaveRules = 'Save and Restart dnscrypt-proxy?';
-  SDefaultRules = 'Your rules will be replaced! Continue?';
+  SDefaultRules = 'The list of rules will be replaced! Continue?';
+  SClearRules = 'The rules will be cleared and disabled. Continue?';
 
 var
   MainForm: TMainForm;

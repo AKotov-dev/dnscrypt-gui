@@ -12,16 +12,18 @@ type
   { TBypassForm }
 
   TBypassForm = class(TForm)
-    BitBtn1: TBitBtn;
-    BitBtn2: TBitBtn;
+    DefaultBtn: TBitBtn;
+    FindBtn: TBitBtn;
+    ClearBtn: TBitBtn;
     FindDialog1: TFindDialog;
     SaveBtn: TBitBtn;
     Memo1: TMemo;
-    procedure BitBtn1Click(Sender: TObject);
-    procedure BitBtn2Click(Sender: TObject);
+    procedure ClearBtnClick(Sender: TObject);
+    procedure DefaultBtnClick(Sender: TObject);
+    procedure FindBtnClick(Sender: TObject);
     procedure FindDialog1Find(Sender: TObject);
     procedure FindDialog1Show(Sender: TObject);
-    procedure FormKeyUp(Sender: TObject; var Key: Word; Shift: TShiftState);
+    procedure FormKeyUp(Sender: TObject; var Key: word; Shift: TShiftState);
     procedure SaveBtnClick(Sender: TObject);
     procedure FormCloseQuery(Sender: TObject; var CanClose: boolean);
     procedure FormShow(Sender: TObject);
@@ -99,15 +101,32 @@ begin
 end;
 
 //Default
-procedure TBypassForm.BitBtn1Click(Sender: TObject);
+procedure TBypassForm.DefaultBtnClick(Sender: TObject);
 begin
   if MessageDlg(SDefaultRules, mtWarning, [mbOK, mbCancel], 0) <> mrOk then Exit;
 
   MainForm.CreateForwardingRules;
   Memo1.Lines.LoadFromFile(MainForm.WorkDir + '/forwarding-rules.txt');
+
+  Modified := False;
 end;
 
-procedure TBypassForm.BitBtn2Click(Sender: TObject);
+//Очистка / Отключение правил
+procedure TBypassForm.ClearBtnClick(Sender: TObject);
+begin
+  if MessageDlg(SClearRules, mtConfirmation, [mbYes, mbNo], 0) = mrYes then
+  begin
+    Memo1.Clear;
+    Memo1.Lines.SaveToFile(MainForm.WorkDir + '/forwarding-rules.txt');
+
+    Modified := False;
+    MainForm.RestartBtn.Click;
+
+    BypassForm.Close;
+  end;
+end;
+
+procedure TBypassForm.FindBtnClick(Sender: TObject);
 begin
   // Сбрасываем позицию поиска при новом открытии (или начинаем с позиции курсора)
   FLastPos := Memo1.SelStart + Memo1.SelLength;
@@ -166,11 +185,10 @@ begin
 end;
 
 //Ctrl+F
-procedure TBypassForm.FormKeyUp(Sender: TObject; var Key: Word;
-  Shift: TShiftState);
+procedure TBypassForm.FormKeyUp(Sender: TObject; var Key: word; Shift: TShiftState);
 begin
   if (Key = Ord('F')) and (ssCtrl in Shift) then
-    BitBtn2.Click;
+    FindBtn.Click;
 end;
 
 end.

@@ -40,7 +40,7 @@
         <IsPartOfProject Value="True"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="18"/>
-        <UsageCount Value="70"/>
+        <UsageCount Value="71"/>
       </Unit0>
       <Unit1>
         <Filename Value="unit1.pas"/>
@@ -50,9 +50,9 @@
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="Unit1"/>
         <IsVisibleTab Value="True"/>
-        <TopLine Value="121"/>
-        <CursorPos X="53" Y="138"/>
-        <UsageCount Value="70"/>
+        <TopLine Value="52"/>
+        <CursorPos X="65" Y="66"/>
+        <UsageCount Value="71"/>
         <Loaded Value="True"/>
         <LoadedDesigner Value="True"/>
       </Unit1>
@@ -62,7 +62,7 @@
         <UnitName Value="PingAndLoadTRD"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="23"/>
-        <UsageCount Value="51"/>
+        <UsageCount Value="52"/>
       </Unit2>
       <Unit3>
         <Filename Value="statustrd.pas"/>
@@ -70,7 +70,7 @@
         <UnitName Value="StatusTRD"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="17"/>
-        <UsageCount Value="38"/>
+        <UsageCount Value="39"/>
       </Unit3>
       <Unit4>
         <Filename Value="socks5settingstrd.pas"/>
@@ -78,7 +78,7 @@
         <UnitName Value="Socks5SettingsTRD"/>
         <EditorIndex Value="-1"/>
         <CursorPos X="26"/>
-        <UsageCount Value="36"/>
+        <UsageCount Value="37"/>
       </Unit4>
       <Unit5>
         <Filename Value="unit2.pas"/>
@@ -87,12 +87,15 @@
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="Unit2"/>
-        <EditorIndex Value="-1"/>
-        <CursorPos X="13"/>
-        <UsageCount Value="28"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="70"/>
+        <CursorPos X="3" Y="73"/>
+        <UsageCount Value="29"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
       </Unit5>
     </Units>
-    <JumpHistory Count="11" HistoryIndex="10">
+    <JumpHistory Count="20" HistoryIndex="19">
       <Position1>
         <Filename Value="unit1.pas"/>
         <Caret Line="29" Column="43" TopLine="26"/>
@@ -137,6 +140,42 @@
         <Filename Value="unit1.pas"/>
         <Caret Line="169" Column="118" TopLine="155"/>
       </Position11>
+      <Position12>
+        <Filename Value="unit2.pas"/>
+        <Caret Column="13"/>
+      </Position12>
+      <Position13>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="119" Column="20" TopLine="100"/>
+      </Position13>
+      <Position14>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="76" Column="3" TopLine="70"/>
+      </Position14>
+      <Position15>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="119" Column="21" TopLine="112"/>
+      </Position15>
+      <Position16>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="114" Column="120" TopLine="99"/>
+      </Position16>
+      <Position17>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="109" Column="3" TopLine="96"/>
+      </Position17>
+      <Position18>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="111" Column="3" TopLine="99"/>
+      </Position18>
+      <Position19>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="73" Column="3" TopLine="70"/>
+      </Position19>
+      <Position20>
+        <Filename Value="unit2.pas"/>
+        <Caret Line="108" Column="34" TopLine="103"/>
+      </Position20>
     </JumpHistory>
     <RunParams>
       <FormatVersion Value="2"/>

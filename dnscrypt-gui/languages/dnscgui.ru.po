@@ -12,25 +12,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.8\n"
 
-#: tbypassform.bitbtn1.caption
-msgid "Default"
-msgstr "Дефолт"
-
-#: tbypassform.bitbtn1.hint
-msgid "Loading default rules"
-msgstr "Загрузка дефолтных правил"
-
-#: tbypassform.bitbtn2.caption
-msgid "Find"
-msgstr "Найти"
-
-#: tbypassform.bitbtn2.hint
-msgid "Ctrl+F"
-msgstr ""
-
 #: tbypassform.caption
 msgid "DNS Forwarding Rules Editor"
 msgstr "Редактор правил пересылки DNS"
+
+#: tbypassform.clearbtn.caption
+msgid "Clear"
+msgstr "Очистить"
+
+#: tbypassform.clearbtn.hint
+msgid "Clear/Disable rules"
+msgstr "Очистить/Отключить правила"
+
+#: tbypassform.defaultbtn.caption
+msgctxt "tbypassform.defaultbtn.caption"
+msgid "Default"
+msgstr "Дефолт"
+
+#: tbypassform.defaultbtn.hint
+msgctxt "tbypassform.defaultbtn.hint"
+msgid "Loading default rules"
+msgstr "Загрузка дефолтных правил"
+
+#: tbypassform.findbtn.caption
+msgctxt "tbypassform.findbtn.caption"
+msgid "Find"
+msgstr "Найти"
+
+#: tbypassform.findbtn.hint
+msgctxt "tbypassform.findbtn.hint"
+msgid "Find text (Ctrl+F)"
+msgstr "Найти текст (Ctrl+F)"
 
 #: tbypassform.savebtn.caption
 msgctxt "tbypassform.savebtn.caption"
@@ -147,9 +159,13 @@ msgctxt "tmainform.stopbtn.caption"
 msgid "Stop"
 msgstr "Стоп"
 
+#: unit1.sclearrules
+msgid "The rules will be cleared and disabled. Continue?"
+msgstr "Правила будут очищены и отключены. Продолжить?"
+
 #: unit1.sdefaultrules
-msgid "Your rules will be replaced! Continue?"
-msgstr "Ваши правила будут замещены! Продолжить?"
+msgid "The list of rules will be replaced! Continue?"
+msgstr "Список правил будет замещён! Продолжить?"
 
 #: unit1.ssaverules
 msgid "Save and Restart dnscrypt-proxy?"

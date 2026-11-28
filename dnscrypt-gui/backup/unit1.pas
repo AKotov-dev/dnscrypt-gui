@@ -64,6 +64,7 @@ resourcestring
   SSearchComplete = 'Search complete. No further matches found.';
   SSaveRules = 'Save and Restart dnscrypt-proxy?';
   SDefaultRules = 'Your rules will be replaced! Continue?';
+  SClearRules = 'The rules will be cleared and disabled. Continue?';
 
 var
   MainForm: TMainForm;
@@ -125,11 +126,8 @@ begin
     S.Add('# Государственные сервисы и налоги');
     S.Add('gosuslugi.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
     S.Add('gu-st.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
-    S.Add('nalog.gov.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
     S.Add('nalog.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
     S.Add('mos.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
-    S.Add('pfr.gov.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
-    S.Add('sfr.gov.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
     S.Add('gov.ru 77.88.8.8, 77.88.8.1, 195.208.4.1');
 
     S.Add('');

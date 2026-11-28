@@ -1,24 +1,36 @@
 msgid ""
 msgstr "Content-Type: text/plain; charset=UTF-8"
 
-#: tbypassform.bitbtn1.caption
+#: tbypassform.caption
+msgid "DNS Forwarding Rules Editor"
+msgstr ""
+
+#: tbypassform.clearbtn.caption
+msgid "Clear"
+msgstr ""
+
+#: tbypassform.clearbtn.hint
+msgid "Clear/Disable rules"
+msgstr ""
+
+#: tbypassform.defaultbtn.caption
+msgctxt "tbypassform.defaultbtn.caption"
 msgid "Default"
 msgstr ""
 
-#: tbypassform.bitbtn1.hint
+#: tbypassform.defaultbtn.hint
+msgctxt "tbypassform.defaultbtn.hint"
 msgid "Loading default rules"
 msgstr ""
 
-#: tbypassform.bitbtn2.caption
+#: tbypassform.findbtn.caption
+msgctxt "tbypassform.findbtn.caption"
 msgid "Find"
 msgstr ""
 
-#: tbypassform.bitbtn2.hint
-msgid "Ctrl+F"
-msgstr ""
-
-#: tbypassform.caption
-msgid "DNS Forwarding Rules Editor"
+#: tbypassform.findbtn.hint
+msgctxt "tbypassform.findbtn.hint"
+msgid "Find text (Ctrl+F)"
 msgstr ""
 
 #: tbypassform.savebtn.caption
@@ -136,8 +148,12 @@ msgctxt "tmainform.stopbtn.caption"
 msgid "Stop"
 msgstr ""
 
+#: unit1.sclearrules
+msgid "The rules will be cleared and disabled. Continue?"
+msgstr ""
+
 #: unit1.sdefaultrules
-msgid "Your rules will be replaced! Continue?"
+msgid "The list of rules will be replaced! Continue?"
 msgstr ""
 
 #: unit1.ssaverules
