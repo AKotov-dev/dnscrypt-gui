@@ -30,7 +30,7 @@ object BypassForm: TBypassForm
     Font.Name = 'Monospace'
     ParentFont = False
     ScrollBars = ssVertical
-    TabOrder = 3
+    TabOrder = 4
     WordWrap = False
     OnChange = Memo1Change
   end
@@ -59,7 +59,7 @@ object BypassForm: TBypassForm
     Caption = 'Save'
     ParentShowHint = False
     ShowHint = True
-    TabOrder = 2
+    TabOrder = 3
     OnClick = SaveBtnClick
   end
   object FindBtn: TBitBtn
@@ -73,7 +73,7 @@ object BypassForm: TBypassForm
     Caption = 'Find'
     ParentShowHint = False
     ShowHint = True
-    TabOrder = 1
+    TabOrder = 2
     OnClick = FindBtnClick
   end
   object ClearBtn: TBitBtn
@@ -85,7 +85,7 @@ object BypassForm: TBypassForm
     Caption = 'Clear'
     ParentShowHint = False
     ShowHint = True
-    TabOrder = 4
+    TabOrder = 1
     OnClick = ClearBtnClick
   end
   object FindDialog1: TFindDialog

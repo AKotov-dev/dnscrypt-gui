@@ -107,8 +107,9 @@ begin
 
   MainForm.CreateForwardingRules;
   Memo1.Lines.LoadFromFile(MainForm.WorkDir + '/forwarding-rules.txt');
-
   Modified := False;
+
+  MainForm.RestartBtn.Click;
 end;
 
 //Очистка / Отключение правил
@@ -189,6 +190,8 @@ procedure TBypassForm.FormKeyUp(Sender: TObject; var Key: word; Shift: TShiftSta
 begin
   if (Key = Ord('F')) and (ssCtrl in Shift) then
     FindBtn.Click;
+
+  if Key = 27 then BypassForm.Close;
 end;
 
 end.

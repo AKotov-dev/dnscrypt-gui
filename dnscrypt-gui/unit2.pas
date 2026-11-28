@@ -190,6 +190,9 @@ procedure TBypassForm.FormKeyUp(Sender: TObject; var Key: word; Shift: TShiftSta
 begin
   if (Key = Ord('F')) and (ssCtrl in Shift) then
     FindBtn.Click;
+
+  //Esc
+  if Key = 27 then BypassForm.Close;
 end;
 
 end.
