@@ -399,7 +399,7 @@ begin
     S.Add('log_files_max_backups = 1');
 
     S.Add('');
-    S.Add('netprobe_address = ' + '''9.9.9.9:53,[2620:fe::fe]:53''');
+    S.Add('netprobe_address = ' + '''' + '9.9.9.9:53,[2620:fe::fe]:53' + '''');
 
     S.Add('');
     if HasIPv6 then
