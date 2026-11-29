@@ -5,7 +5,7 @@ name=dnscrypt-gui
 version=1.6
 
 [RELEASE]
-release=0.mrx10
+release=0.fc45
 
 [GROUP]
 group=Networking/Other
@@ -31,7 +31,7 @@ urlcopy=https://github.com/AKotov-dev/dnscrypt-gui
 license=GPLv3
 
 [DEPS]
-deps=systemd libcap-utils gtk2
+deps=systemd libcap gtk2
 
 [META]
 meta=0
@@ -103,7 +103,7 @@ toolversion=4.6
 0=v1.6
 1=+ Added DNS Forwarding Rules Editor (bypass)
 2=+ Improved /etc/systemd/user/dnscrypt-proxy.service
-3=+ Self-contained RPM and DEB packages
+3=+ Self-contained RPM and DEB packages (Mageia/Fedora/Debian/Ubuntu)
 4=
 5=**Note**
 6=- After updating, click the "Restart" button to apply the DNS forwarding rules
