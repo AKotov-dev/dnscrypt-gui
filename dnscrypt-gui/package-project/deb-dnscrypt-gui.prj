@@ -101,7 +101,7 @@ toolversion=4.6
 
 [INFO]
 0=v1.6
-1=+ Added DNS Forwarding Rules Editor
+1=+ Added DNS Forwarding Rules Editor (bypass)
 2=+ Improved /etc/systemd/user/dnscrypt-proxy.service
 3=+ Self-contained RPM and DEB packages
 4=

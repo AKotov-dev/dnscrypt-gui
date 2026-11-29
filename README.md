@@ -11,7 +11,7 @@ DNSCrypt-GUI - GUI for managing the dnscrypt-proxy server
 + ~/.config/dnscrypt-gui/dnscrypt-proxy.toml - *dnscrypt-proxy configuration*
 + ~/.config/dnscrypt-gui/public-resolvers.md - *up-to-date resolver list and signature*
 
-Starting with **v1.6**, DNS forwarding rules for specified domains have been added. This prevents blocks from government websites that require a sovereign (national) DNS. If you don't need forwarding rules and want to encrypt all DNS traffic, simply delete these rules.  
+Starting with **v1.6**, DNS forwarding rules for specified domains have been added ("bypass" button). This prevents blocks from government websites that require a sovereign (national) DNS. If you don't need forwarding rules and want to encrypt all DNS traffic, simply delete these rules.  
   
 ![](./Screenshot3.png)  
   
