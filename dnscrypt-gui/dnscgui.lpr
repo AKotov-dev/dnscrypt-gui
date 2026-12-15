@@ -18,8 +18,8 @@ uses
 
 begin
   RequireDerivedFormResource := True;
-  Application.Title := 'DNSCrypt-GUI v1.6';
-  Application.Scaled := True;
+  Application.Title:='DNSCrypt-GUI v1.7';
+  Application.Scaled:=True;
   Application.Initialize;
   Application.CreateForm(TMainForm, MainForm);
   Application.CreateForm(TBypassForm, BypassForm);
