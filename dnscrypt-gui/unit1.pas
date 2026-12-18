@@ -463,6 +463,8 @@ begin
 
     S.Add('');
     S.Add('cache_file = ' + '''' + WorkDir + '/public-resolvers.md' + '''');
+
+    //Актуальный minisign_key здесь: https://github.com/DNSCrypt/dnscrypt-resolvers
     S.Add('minisign_key = ' + '''' +
       'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3' + '''');
     S.Add('refresh_delay = 73');
